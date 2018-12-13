@@ -1,0 +1,73 @@
+연동규격서
+
+<< JOIN : 가입>>
+
+요청
+URL : http://{URL}/join
+[cols=2*,options=header]
+|===
+|KEY
+|VALUE
+
+|user_id
+| {aes-256}
+
+|user_pass
+|{aes-256}
+
+|===
+
+결과
+[cols=2*,options=header]
+|===
+|요류코드
+|설명
+
+|SUCCESS
+|정상
+
+|DB_ERROR
+|디비에러
+
+|ALREADY_USER_EXISTS
+|이미 등록된 ID
+|===
+
+
+
+<< JOIN : 가입 >>
+
+요청
+URL : http://{URL}/join
+[cols=2*,options=header]
+|===
+|KEY
+|VALUE
+
+|user_id
+|{aes-256}
+
+|user_pass
+|{aes-256}
+
+|user_hash
+|String
+|===
+
+
+
+결과
+[cols=2*,options=header]
+|===
+|요류코드
+|설명
+
+|SUCCESS
+|정상
+
+|ALREADY_CONNECTED 
+|이미 다른 PC에서 로그인 했음
+
+|UNKNOW_ERROR
+|비정상적인 오류
+|===
