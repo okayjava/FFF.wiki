@@ -35,10 +35,10 @@ URL : http://{URL}/join
 
 
 
-<< JOIN : 가입 >>
+<< LOGIN : 로그인 >>
 
 요청
-URL : http://{URL}/join
+URL : http://{URL}/login
 [cols=2*,options=header]
 |===
 |KEY
